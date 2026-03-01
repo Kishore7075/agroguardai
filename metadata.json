@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Copy of AgroGuard AI - Smart Crop Doctor",
+  "description": "An AI-powered crop disease detection platform that helps farmers identify pests and diseases through image analysis, providing expert pesticide and organic remedy recommendations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
